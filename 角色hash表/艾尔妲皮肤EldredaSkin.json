@@ -1,0 +1,446 @@
+[
+  {
+    "component_name": "Hair-头发",
+    "draw_vb": "11fbb629",
+    "position_vb": "d26c106c",
+    "texcoord_vb": "ef3b8813",
+    "blend_vb": "cbccb5ba",
+    "ib": "e12e13f8",
+    "object_indexes": [
+      0,
+      33363
+    ],
+    "object_index_counts": [
+      33363,
+      7044
+    ],
+    "object_classifications": [
+      "A",
+      "B"
+    ],
+    "texture_hashes": [
+      [
+        [
+          "Diffuse",
+          ".dds",
+          "c8f551a1"
+        ],
+        [
+          "NormalMap",
+          ".dds",
+          "ebac056e"
+        ],
+        [
+          "LightMap",
+          ".dds",
+          "0e569668"
+        ],
+        [
+          "MaterialMap",
+          ".dds",
+          "f5a62118"
+        ]
+      ],
+      [
+        [
+          "Diffuse",
+          ".dds",
+          "c8f551a1"
+        ],
+        [
+          "NormalMap",
+          ".dds",
+          "ebac056e"
+        ],
+        [
+          "LightMap",
+          ".dds",
+          "0e569668"
+        ],
+        [
+          "MaterialMap",
+          ".dds",
+          "f5a62118"
+        ]
+      ]
+    ],
+    "_author": "踩蘑菇网绿林小子制作，Github-GreenLzz-Make"
+  },
+  {
+    "component_name": "HairShadow-头发阴影",
+    "draw_vb": "9619ded9",
+    "position_vb": "e5fc1430",
+    "texcoord_vb": "c6821764",
+    "blend_vb": "5aebe7c4",
+    "ib": "8124fc03",
+    "object_indexes": [
+      0
+    ],
+    "object_index_counts": [
+      7047
+    ],
+    "object_classifications": [
+      "A"
+    ],
+    "texture_hashes": [
+      []
+    ],
+    "_author": "踩蘑菇网绿林小子制作，Github-GreenLzz-Make"
+  },
+  {
+    "component_name": "Hairpin-发夹",
+    "draw_vb": "5aa9983a",
+    "position_vb": "82e6d3a3",
+    "texcoord_vb": "076d7fa6",
+    "blend_vb": "1d5477f4",
+    "ib": "f6e001b9",
+    "object_indexes": [
+      0
+    ],
+    "object_index_counts": [
+      546
+    ],
+    "object_classifications": [
+      "A"
+    ],
+    "texture_hashes": [
+      [
+        [
+          "Diffuse",
+          ".dds",
+          "eb0bd321"
+        ],
+        [
+          "NormalMap",
+          ".dds",
+          "ebac056e"
+        ],
+        [
+          "LightMap",
+          ".dds",
+          "1cd0b217"
+        ],
+        [
+          "MaterialMap",
+          ".dds",
+          "2e617eca"
+        ]
+      ]
+    ],
+    "_author": "踩蘑菇网绿林小子制作，Github-GreenLzz-Make"
+  },
+  {
+    "component_name": "HeadCorner-头角",
+    "draw_vb": "4940a158",
+    "position_vb": "d466f803",
+    "texcoord_vb": "9cdc818e",
+    "blend_vb": "4397cbe0",
+    "ib": "4b55e749",
+    "object_indexes": [
+      0
+    ],
+    "object_index_counts": [
+      4908
+    ],
+    "object_classifications": [
+      "A"
+    ],
+    "texture_hashes": [
+      [
+        [
+          "Diffuse",
+          ".dds",
+          "c8f551a1"
+        ],
+        [
+          "NormalMap",
+          ".dds",
+          "ebac056e"
+        ],
+        [
+          "LightMap",
+          ".dds",
+          "0e569668"
+        ],
+        [
+          "MaterialMap",
+          ".dds",
+          "f5a62118"
+        ]
+      ]
+    ],
+    "_author": "踩蘑菇网绿林小子制作，Github-GreenLzz-Make"
+  },
+  {
+    "component_name": "EarPendant-耳坠",
+    "draw_vb": "3ae7e45e",
+    "position_vb": "974c50f0",
+    "texcoord_vb": "15df8250",
+    "blend_vb": "7848ef8d",
+    "ib": "62d005b3",
+    "object_indexes": [
+      0
+    ],
+    "object_index_counts": [
+      180
+    ],
+    "object_classifications": [
+      "A"
+    ],
+    "texture_hashes": [
+      [
+        [
+          "Diffuse",
+          ".dds",
+          "eb0bd321"
+        ],
+        [
+          "NormalMap",
+          ".dds",
+          "ebac056e"
+        ],
+        [
+          "LightMap",
+          ".dds",
+          "1cd0b217"
+        ],
+        [
+          "MaterialMap",
+          ".dds",
+          "2e617eca"
+        ]
+      ]
+    ],
+    "_author": "踩蘑菇网绿林小子制作，Github-GreenLzz-Make"
+  },
+  {
+    "component_name": "Body-身体",
+    "draw_vb": "50e03149",
+    "position_vb": "8a3f231d",
+    "texcoord_vb": "6621b13a",
+    "blend_vb": "ef884f9a",
+    "ib": "8e773566",
+    "object_indexes": [
+      0
+    ],
+    "object_index_counts": [
+      42543
+    ],
+    "object_classifications": [
+      "A"
+    ],
+    "texture_hashes": [
+      [
+        [
+          "Diffuse",
+          ".dds",
+          "eb0bd321"
+        ],
+        [
+          "NormalMap",
+          ".dds",
+          "ebac056e"
+        ],
+        [
+          "LightMap",
+          ".dds",
+          "1cd0b217"
+        ],
+        [
+          "MaterialMap",
+          ".dds",
+          "2e617eca"
+        ]
+      ]
+    ],
+    "_author": "踩蘑菇网绿林小子制作，Github-GreenLzz-Make"
+  },
+  {
+    "component_name": "PantsAndShoes-裤子和鞋",
+    "draw_vb": "818c8ea1",
+    "position_vb": "a3038cd9",
+    "texcoord_vb": "e8872d52",
+    "blend_vb": "945f4978",
+    "ib": "80064a26",
+    "object_indexes": [
+      0
+    ],
+    "object_index_counts": [
+      22131
+    ],
+    "object_classifications": [
+      "A"
+    ],
+    "texture_hashes": [
+      [
+        [
+          "Diffuse",
+          ".dds",
+          "f72687bb"
+        ],
+        [
+          "NormalMap",
+          ".dds",
+          "ebac056e"
+        ],
+        [
+          "LightMap",
+          ".dds",
+          "41e6c2e8"
+        ],
+        [
+          "MaterialMap",
+          ".dds",
+          "29adfb75"
+        ]
+      ]
+    ],
+    "_author": "踩蘑菇网绿林小子制作，Github-GreenLzz-Make"
+  },
+  {
+    "component_name": "Eyebrow-眉毛",
+    "draw_vb": "e2c8decf",
+    "position_vb": "52587c5e",
+    "texcoord_vb": "de79fec9",
+    "blend_vb": "611f1c52",
+    "ib": "e9ec2588",
+    "object_indexes": [
+      0
+    ],
+    "object_index_counts": [
+      102
+    ],
+    "object_classifications": [
+      "A"
+    ],
+    "texture_hashes": [
+      [
+        [
+          "Diffuse",
+          ".dds",
+          "f5dcc4ce"
+        ]
+      ]
+    ],
+    "_author": "踩蘑菇网绿林小子制作，Github-GreenLzz-Make"
+  },
+  {
+    "component_name": "Face-脸",
+    "draw_vb": "582337ac",
+    "position_vb": "6231a4eb",
+    "texcoord_vb": "af751b4e",
+    "blend_vb": "ad8ca3d1",
+    "ib": "d64c8a36",
+    "object_indexes": [
+      0,
+      3138,
+      4158
+    ],
+    "object_index_counts": [
+      3138,
+      1020,
+      7344
+    ],
+    "object_classifications": [
+      "A",
+      "B",
+      "C"
+    ],
+    "texture_hashes": [
+      [
+        [
+          "Diffuse",
+          ".dds",
+          "f5dcc4ce"
+        ]
+      ],
+      [
+        [
+          "Diffuse",
+          ".dds",
+          "f5dcc4ce"
+        ]
+      ],
+      [
+        [
+          "Diffuse",
+          ".dds",
+          "f5dcc4ce"
+        ]
+      ]
+    ],
+    "_author": "踩蘑菇网绿林小子制作，Github-GreenLzz-Make"
+  },
+  {
+    "component_name": "Flag-旗帜",
+    "draw_vb": "3554b0e1",
+    "position_vb": "9e409c4f",
+    "texcoord_vb": "fe28c3f5",
+    "blend_vb": "ef7cb8cc",
+    "ib": "d19943eb",
+    "object_indexes": [
+      0
+    ],
+    "object_index_counts": [
+      3840
+    ],
+    "object_classifications": [
+      "A"
+    ],
+    "texture_hashes": [
+      []
+    ],
+    "_author": "踩蘑菇网绿林小子制作，Github-GreenLzz-Make"
+  },
+  {
+    "component_name": "weapon武器",
+    "draw_vb": "d636413e",
+    "position_vb": "7af32fab",
+    "texcoord_vb": "995ab5b0",
+    "blend_vb": "b1bb36df",
+    "ib": "33524c32",
+    "object_indexes": [
+      0
+    ],
+    "object_index_counts": [
+      9972
+    ],
+    "object_classifications": [
+      "A"
+    ],
+    "texture_hashes": [
+      [
+        [
+          "Diffuse",
+          ".dds",
+          "fd1f8220"
+        ],
+        [
+          "NormalMap",
+          ".dds",
+          "ebac056e"
+        ],
+        [
+          "LightMap",
+          ".dds",
+          "1d46c169"
+        ],
+        [
+          "MaterialMap",
+          ".dds",
+          "00123fd7"
+        ]
+      ]
+    ],
+    "_author": "踩蘑菇网绿林小子制作，Github-GreenLzz-Make"
+  },
+  {
+    "_note": "作者信息",
+    "_author": "踩蘑菇网绿林小子制作，Github-GreenLzz-Make",
+    "_notice": "Please do not reprint without permission, otherwise no future updates will be uploaded. 请勿私自转载，否则后期不再上传。",
+    "_urls": [
+      "https://github.com/hefengchang",
+      "https://www.caimogu.cc/user/1761398.html"
+    ]
+  }
+]
