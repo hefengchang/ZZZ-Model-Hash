@@ -4,7 +4,7 @@
     "draw_vb": "11fbb629",
     "position_vb": "d26c106c",
     "texcoord_vb": "ef3b8813",
-    "blend_vb": "cbccb5ba",
+    "blend_vb": "5efba8f8",
     "ib": "e12e13f8",
     "object_indexes": [
       0,
@@ -216,8 +216,8 @@
   {
     "component_name": "Body-身体",
     "draw_vb": "50e03149",
-    "position_vb": "8a3f231d",
-    "texcoord_vb": "6621b13a",
+    "position_vb": "673b7204",
+    "texcoord_vb": "c1aadc2a",
     "blend_vb": "ef884f9a",
     "ib": "8e773566",
     "object_indexes": [

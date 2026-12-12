@@ -1,4 +1,57 @@
 ===============================================================================
+  3.3 -> 3.4
+===============================================================================
+【哲-泳装WiseSwimwear】
+IB: 1fdaf388（脸）
+  Diffuse: 5d75fddc -> ab41d4e5
+  Diffuse: 588d7d2d -> 78f619bc
+
+【哲-皮肤WiseSkin】
+IB: 1fdaf388（脸）
+  Diffuse: 5d75fddc -> ab41d4e5
+  Diffuse: 588d7d2d -> 78f619bc
+
+【哲Wise】
+IB: 1fdaf388（脸）
+  Diffuse: 5d75fddc -> ab41d4e5
+  Diffuse: 588d7d2d -> 78f619bc
+
+【哲校服WiseSchoolUniform】
+IB: 22fe3236（身体）
+  LightMap: bd86c7c4 -> fb1e45c8
+  LightMap: 8d09dc95 -> bd5bb052
+IB: 8a1ec07e（颈部）
+  LightMap: bd86c7c4 -> fb1e45c8
+  LightMap: 8d09dc95 -> bd5bb052
+IB: 1fdaf388（脸部）
+  Diffuse: 5d75fddc -> ab41d4e5
+  Diffuse: 588d7d2d -> 78f619bc
+
+【洛克茜Roxy】
+IB: 224a50cf（眉毛）
+  position_vb: 54106b0e -> d97731a3
+
+【知更鸟Robin】
+IB: a9d76190（眉毛）
+  position_vb: 2bb8e773 -> 982a8f6c
+
+【艾尔妲Eldreda】
+IB: e12e13f8（头发）
+  blend_vb: cbccb5ba -> 5efba8f8
+
+【艾尔妲皮肤EldredaSkin】
+IB: e12e13f8（头发）
+  blend_vb: cbccb5ba -> 5efba8f8
+IB: 8e773566（身体）
+  position_vb: 8a3f231d -> 673b7204
+  texcoord_vb: 6621b13a -> c1aadc2a
+
+【铃校服BelleSchoolUniform】
+IB: feb1c4cd（身体）
+  LightMap: 42310c0e -> 155a9b11
+  LightMap: e1f357ec -> d2538f0d
+
+===============================================================================
   3.2 -> 3.3
 ===============================================================================
 【千夏应援ChinatsuCheer】
@@ -519,9 +572,27 @@ IB: d9e49957（身体）/b4f608f5(转轮轴承)
     Blend: 757bc7cc -> 015fbf96
 
 【哲-泳装WiseSwimwear】
-  IB: cb272754 -> 0ec31440（头发）※ 模型变化不可修复
+  IB: cb272754 -> 0ec31440（头发） ，模型变化，原来为完整的头发，
+    现在从身体ib拆分出帽子与头发合并，头发被帽子盖着的部分消失。
+  position_vb: 16ac44f6 -> 1a6be2b0
+  texcoord_vb: 5c5bde90 -> 951a90bf
+  Blend_vb: 82396952 -> 16c55ecc
+  VertexLimitVB: 77045a80 -> 20f40e82
+  object_indexes: [0] -> [0, 1008]
+  object_classifications: ['A', 'B']
+
   IB: 3f771e63 -> 8d08b190（头发阴影）
-  IB: 4fe696c8 -> 19a3f02e（身体）※ 模型变化不可修复
+  position_vb: 14fff21a -> 4af493e5
+  texcoord_vb: 49d81f9a -> ad7d7eca
+  Blend_vb: a2c79f8d -> 795e9a7c
+  VertexLimitVB: 8e9a12c7 -> 681651f9
+
+  IB: 4fe696c8 -> 19a3f02e（身体）
+  position_vb: d6c86c1e -> 71a703c7
+  texcoord_vb: acfe9fe4 -> 31d424fc
+  Blend_vb: d4147320 -> 9ab40475
+  VertexLimitVB: 18e704a8 -> 44accf08
+  object_indexes: [0, 52278] -> [0, 51270]
 
 【铃Belle】
   IB: bea4a483(头发)弃用，使用与铃校服和道服相同的头发IB：aa9ffb85
@@ -758,6 +829,7 @@ IB: d9e49957（身体）/b4f608f5(转轮轴承)
     texcoord_vb: acec29f8 -> fa617c9a
     blend_vb: 8721477f -> e42171df
     object_indexes: [0, 33780] -> [0, 16986]
+  IB: 7c6eb690 -> 27805144
   IB: ef86fc9f
     Texcoord: 9f2f7c53 -> 1fa404c1
 
@@ -948,3 +1020,11 @@ IB: d9e49957（身体）/b4f608f5(转轮轴承)
     MaterialMap: 16a1fb10 -> 7e6747ac
     Diffuse: c13cac2c -> 89509335
     MaterialMap: 9a79cf64 -> 229c5b0f
+
+
+--------------------
+作者: 踩蘑菇网绿林小子制作，Github-GreenLzz-Make
+声明: 请勿私自转载，否则后期不再上传。
+网址1: https://github.com/hefengchang
+网址2: https://www.caimogu.cc/user/1761398.html
+--------------------
